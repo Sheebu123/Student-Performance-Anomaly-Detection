@@ -1,0 +1,16 @@
+reg_no,student_name,subject_code,subject_name,credits,is_practical,attendance,ca,mid_term,end_term
+101,Sheebu Tiwari,CS101,Data Structures,4,FALSE,1,2,4,38
+101,Sheebu Tiwari,CS102,Digital Logic,3,FALSE,5,25,30,35
+101,Sheebu Tiwari,CS103,Lab Programming,2,TRUE,5,10,,45
+102,Aman Sharma,CS101,Data Structures,4,FALSE,5,25,30,39
+102,Aman Sharma,CS102,Digital Logic,3,FALSE,3,20,19,29
+102,Aman Sharma,CS103,Lab Programming,2,TRUE,1,2,,5
+103,Ria Singh,CS101,Data Structures,4,FALSE,5,2,9,35
+103,Ria Singh,CS102,Digital Logic,3,FALSE,0.5,7.1,2,20.2
+103,Ria Singh,CS103,Lab Programming,2,TRUE,0.7,0.5,,2.9
+104,Aditya Mehta,CS101,Data Structures,4,FALSE,3.3,23.7,15.9,17.7
+104,Aditya Mehta,CS102,Digital Logic,3,FALSE,1.5,19.5,9.8,34.8
+104,Aditya Mehta,CS103,Lab Programming,2,TRUE,4.2,16.1,,28.5
+105,Neha Verma,CS101,Data Structures,4,FALSE,2.5,3.1,9.9,21.5
+105,Neha Verma,CS102,Digital Logic,3,FALSE,0.1,6.1,12.8,27.1
+105,Neha Verma,CS103,Lab Programming,2,TRUE,2.1,24,,27.1
